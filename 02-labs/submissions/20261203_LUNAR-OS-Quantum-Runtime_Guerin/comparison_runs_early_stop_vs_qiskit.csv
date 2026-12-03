@@ -1,0 +1,9 @@
+comparison_run,context,arm,instance,shots_total,job_ids,qpu_billed_s_for_arm_both_instances_together,cpu_verify_polish_ms,best_raw_shot_objective,final_objective_after_cpu_polish,optimum_reached,cz_count,gates_on_dead_qubits
+1,separate jobs,"LUNAR (early stop, salvos of 256)",karate,256,dc8oriku51gc73d3l5og,2,8.4,-15 (stable set 15),20,"yes, by CPU polish",48,0
+1,separate jobs,"LUNAR (early stop, salvos of 256)",labs025,768,dc8oriku51gc73d3l5og; dc8ormuuqakc73dqp2c0; dc8oru4u51gc73d3l650,6,27.1,108-124 (best raw shot),48,no,44,0
+1,separate jobs,"Qiskit opt3 (single job, 4000 shots)",karate,4000,dc8oqu44hfqc73cit6ig,4,15.5,-15 (stable set 15),20,"yes, by CPU polish",48,19
+1,separate jobs,"Qiskit opt3 (single job, 4000 shots)",labs025,4000,dc8oqu44hfqc73cit6ig,4,51.3,76,48,no,44,0
+2,Batch 4e7a51a4-477f-4077-ad09-04e84f8928e7,"LUNAR (early stop, salvos of 256)",karate,256,dc8p0reuqakc73dqp880,2,4.8,-16 (stable set 16),20,"yes, by CPU polish",48,0
+2,Batch 4e7a51a4-477f-4077-ad09-04e84f8928e7,"LUNAR (early stop, salvos of 256)",labs025,768,dc8p0reuqakc73dqp880; dc8p0tuuqakc73dqp8bg; dc8p1044hfqc73citdf0,6,31.0,"120 (best raw shot, salvo 3)",36,"yes, salvo 3, by CPU polish (raw best shot 120)",44,0
+2,Batch 4e7a51a4-477f-4077-ad09-04e84f8928e7,"Qiskit opt3 (single job, 4000 shots)",karate,4000,dc8ovk7iuias73adp6dg,4,15.9,-16 (stable set 16),20,"yes, by CPU polish",48,19
+2,Batch 4e7a51a4-477f-4077-ad09-04e84f8928e7,"Qiskit opt3 (single job, 4000 shots)",labs025,4000,dc8ovk7iuias73adp6dg,4,47.2,60,44,no,44,0
