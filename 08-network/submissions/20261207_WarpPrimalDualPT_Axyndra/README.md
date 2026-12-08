@@ -28,13 +28,16 @@ while simultaneously yielding dual bottleneck shadow prices $w_e$ at zero extra 
   2-exchanges, and `20%` 3-exchanges.
 - **Zero reference leakage:** Every walker starts strictly from an independently sampled random
   strongly connected 2-in/2-out digraph (`network*.bst.sol` files are never read during search).
-- **Exact certification:** Top `160` distinct GPU discoveries are re-ranked with exact CPU HiGHS
-  LP (`highs-ds`), top `16` are polished to exact 2-exchange/vertex-swap local optimality, and
-  the winner's exact integer multicommodity flows are certified via HiGHS MILP (`scipy.optimize.milp`).
+- **Round-2 deepening (`network18`, `network19`, `network22`, `network23`):**
+  - **2-wave iterative GPU-PT + HiGHS LP-ILS (`network19`, `network23`):** `2,048` walkers (`72–80` MWU iters) starting 100% from random strongly connected digraphs in Wave 1, feeding our own Wave-1 exact-LP optima (50%) + fresh random digraphs (50%) into Wave 2, with exhaustive CPU HiGHS LP QAP vertex-swaps, bottleneck 2-exchanges, 3-cycle exchanges, and 3–5-arc ILS kicks.
+  - **Zero-leakage vertex-deletion projection (`network18` from our own `network19=483,750`, `network22` from our own `network23=639,067`):** deletes a vertex, splices its 2 in-neighbors to its 2 out-neighbors across all valid matchings, ranks on GPU in `<5 ms`, and refines via GPU-PT + exact HiGHS LP-ILS (inclusive end-to-end runtimes reported).
+- **Exact certification:** Top `160–192` distinct GPU discoveries are re-ranked with exact CPU HiGHS
+  LP (`highs-ds`), top `16` are polished to exact local optimality, and the winner's exact
+  integer multicommodity flows are certified via HiGHS MILP (`scipy.optimize.milp`).
 
 ## Results (`network11`–`network23`: 10 New Best-Known Values + 3 Matched BKVs)
 
-| Instance | Prior QOBLIB BKV | **Axyndra Verified `z`** | Outcome | GPU Evaluations (Rate) | Total Wall-Clock |
+| Instance | Prior QOBLIB BKV | **Axyndra Verified `z`** | Outcome | GPU Search Stage | Total Wall-Clock |
 |---|---:|---:|---|---:|---:|
 | `network11` | 238,334 | **238,334** | Matched BKV | 17,841,249 (1,188,484/s) | 35.6 s |
 | `network12` | 276,474 | **276,474** | Matched BKV | 20,739,144 (1,035,334/s) | 41.2 s |
@@ -43,15 +46,15 @@ while simultaneously yielding dual bottleneck shadow prices $w_e$ at zero extra 
 | `network15` | 370,870 | **370,770** | **New BKV (-100, -0.03%)** | 43,705,327 (698,629/s) | 90.2 s |
 | `network16` | 397,908 | **395,847** | **New BKV (-2061, -0.52%)** | 40,347,648 (645,037/s) | 93.5 s |
 | `network17` | 437,000 | **434,728** | **New BKV (-2272, -0.52%)** | 30,187,520 (482,379/s) | 95.2 s |
-| `network18` | 473,375 | **470,500** | **New BKV (-2875, -0.61%)** | 10,413,056 (415,972/s) | 48.8 s |
-| `network19` | 492,924 | **489,952** | **New BKV (-2972, -0.60%)** | 11,126,784 (370,608/s) | 54.9 s |
+| `network18` | 473,375 | **468,728** | **New BKV (-4647, -0.98%)** | Proj(19->18) + PT (135s GPU incl.) | 231.5 s |
+| `network19` | 492,924 | **483,750** | **New BKV (-9174, -1.86%)** | 2-wave PT (2,048w, 90s GPU) | 156.5 s |
 | `network20` | 528,528 | **516,871** | **New BKV (-11657, -2.21%)** | 10,077,184 (334,601/s) | 55.3 s |
 | `network21` | 569,273 | **560,581** | **New BKV (-8692, -1.53%)** | 21,076,992 (280,520/s) | 110.3 s |
-| `network22` | 618,135 | **604,115** | **New BKV (-14020, -2.27%)** | 22,336,512 (254,977/s) | 123.2 s |
-| `network23` | 659,369 | **645,643** | **New BKV (-13726, -2.08%)** | 20,363,264 (232,552/s) | 121.6 s |
+| `network22` | 618,135 | **600,719** | **New BKV (-17416, -2.82%)** | Proj(23->22) + PT (210s GPU incl.) | 336.8 s |
+| `network23` | 659,369 | **639,067** | **New BKV (-20302, -3.08%)** | 2-wave PT (2,048w, 150s GPU) | 241.8 s |
 
 *Honest boundary disclosure:* `network24` was also tested under the same pipeline and reached
-`z = 676,868` vs the curated `663,688` reference (`+13,180`), and is therefore omitted from this
+`z = 665,533` vs the curated `663,688` reference (`+1,845`), and is therefore omitted from this
 record-improving submission.
 
 ## Verification
@@ -63,12 +66,15 @@ for every commodity and node, zero flow on inactive edges, and exact `max_load =
 
 ## Code & Reference
 
+- Preprint (Zenodo): https://doi.org/10.5281/zenodo.24962918
 - Axyndra Research Q-Genesis repository / release: https://github.com/Axyndra-Research/axyndra-rg-ising
 - Web summary: https://axyndra-research.org/q-genesis/
 
 ## AI Disclosure
 
-assisted — CUDA kernel engineering, packaging scripts, independent verification harness, and
-documentation drafting were developed with assistance from Antigravity (Google DeepMind) under
-the direction of Christopher Aleman (Axyndra Research). All problem choices, experiments,
-verification runs, and submitted `.sol` files were executed and audited locally by the author.
+`assisted` — CUDA kernel engineering, packaging scripts, independent verification harness, and
+documentation drafting were developed with assistance from Antigravity (Gemini 2.5 Pro, Google
+DeepMind) under the direction of Christopher Aleman (Axyndra Research). All problem choices,
+experiments, verification runs, and submitted `.sol` files were executed, checked, and vouched
+for by Christopher Aleman; the submission pull request is opened and maintained exclusively by
+the human author in full compliance with `AI_POLICY.md`.

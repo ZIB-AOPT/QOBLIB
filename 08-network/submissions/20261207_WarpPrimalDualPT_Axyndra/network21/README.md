@@ -7,9 +7,9 @@ This directory contains the submission for the problem **network21**.
 | Problem | network21 |
 | Submitter | Christopher Aleman |
 | Affiliation | Axyndra Research |
-| Date | 2026-12-07 |
+| Date | 2026-12-08 |
 | ====== |  |
-| Reference | https://github.com/Axyndra-Research/axyndra-rg-ising |
+| Reference | https://doi.org/10.5281/zenodo.24962918 |
 | Best Objective Value | 560581 |
 | Optimality Bound | N/A |
 | ====== |  |
@@ -25,8 +25,8 @@ This directory contains the submission for the problem **network21**.
 | Workflow | Warp-native RTX 4090 GPU Primal-Dual Parallel Tempering (128 independent 8-replica ladders = 1,024 concurrent walkers) evaluating the exact LP dual z_LP(G) = max_{w in Delta_E} sum_{s,t} 1000*T[s,t]*d_w(s,t) via warp-parallel Dijkstra and Polyak Entropic Mirror Ascent (56 iters, 230k-1.36M graphs/s). Joint move portfolio: 22% QAP Vertex-Swap(u,v) graph isomorphisms, 40% dual-shadow-price bottleneck 2-exchanges, 18% uniform 2-exchanges, 20% 3-exchanges. Every walker starts from an independently sampled random 2-in/2-out digraph (published solutions are never read). Top 160 distinct candidates are re-evaluated with exact CPU HiGHS LP, top 16 are polished to 2-exchange/vertex-swap local optimality, and the winner's exact integer flows are certified with HiGHS MILP. |
 | Algorithm Type | Stochastic |
 | Paradigm | Classical |
-| # Runs | 2 |
-| # Feasible Runs | 2 |
+| # Runs | 3 |
+| # Feasible Runs | 3 |
 | # Successful Runs | 1 |
 | Success Threshold | 0 |
 | ====== |  |

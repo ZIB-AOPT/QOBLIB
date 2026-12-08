@@ -7,9 +7,9 @@ This directory contains the submission for the problem **network11**.
 | Problem | network11 |
 | Submitter | Christopher Aleman |
 | Affiliation | Axyndra Research |
-| Date | 2026-12-07 |
+| Date | 2026-12-08 |
 | ====== |  |
-| Reference | https://github.com/Axyndra-Research/axyndra-rg-ising |
+| Reference | https://doi.org/10.5281/zenodo.24962918 |
 | Best Objective Value | 238334 |
 | Optimality Bound | N/A |
 | ====== |  |
