@@ -1,4 +1,4 @@
-# MIS-QAOA with exact reductions and clique-cover encoding
+# Clique-Aware QAOA Hardware Pipeline for MIS
 
 This pull request contributes quantum-hardware results for 22 QOBLIB maximum independent set instances, using QAOA at depth $p=2$ on IBM Quantum's `ibm_boston` backend.
 
