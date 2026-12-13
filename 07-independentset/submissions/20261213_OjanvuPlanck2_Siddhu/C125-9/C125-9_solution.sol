@@ -1,0 +1,36 @@
+# Objective value = 34
+# Independent set for C125-9 solved on Ojanvu Planck 2 (Ojanvu Quantum Labs) via Ojanvu Quantum Cloud (https://cloud.ojanvu.com) (job_id=oj_job_cae10b43f94f4bfc, hw_s=2.463)
+1
+5
+7
+9
+11
+17
+19
+25
+29
+31
+34
+44
+49
+52
+54
+55
+65
+66
+70
+77
+79
+80
+82
+85
+93
+96
+98
+103
+104
+110
+114
+117
+122
+125
