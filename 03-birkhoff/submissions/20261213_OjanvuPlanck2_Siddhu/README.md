@@ -12,6 +12,11 @@ All 40 instances across `qbench_03_dense`, `qbench_03_sparse`, `qbench_04_dense`
 
 QOBLIB maintainers who wish to verify runs independently can request free early access and an API key on https://cloud.ojanvu.com/.
 
+## AI Disclosure
+
+- **AI involvement:** `assisted`
+- **Details:** Helper runner scripts for formatting QOBLIB submission files and drafting this README were prepared with assistance from Google Antigravity (Gemini), then reviewed, verified, and approved by Siddhu Chelluru. All 40 linear systems were solved live on Ojanvu Planck 2 through Ojanvu Quantum Cloud (`cloud.ojanvu.com`), and all 40 solutions passed exact reconstruction verification and `misc/ci/check_submission.py`.
+
 ## Live Cloud Results (40 / 40 Exact Reconstructions)
 
 | Instance | n | Cardinality (k) | L2 Residual | Wall Time (s) | Cloud Job ID |
