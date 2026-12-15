@@ -1,0 +1,33 @@
+c Undirected Graph with Diameter 2 (max degree <= 4)
+c Ojanvu Planck 2 live cloud QUBO seed: oj_job_c4f902f5e92c4026
+p edge 15 30
+e 1 8
+e 1 11
+e 1 12
+e 1 14
+e 2 3
+e 2 5
+e 2 7
+e 2 11
+e 3 8
+e 3 10
+e 3 14
+e 4 7
+e 4 9
+e 4 11
+e 4 14
+e 5 9
+e 5 12
+e 5 13
+e 6 10
+e 6 11
+e 6 13
+e 6 15
+e 7 12
+e 7 15
+e 8 9
+e 8 15
+e 9 10
+e 10 12
+e 13 14
+e 13 15
