@@ -1,0 +1,38 @@
+# Ojanvu Planck 2 live cloud QUBO submission (job_id: oj_job_f15f111020b84608)
+instance po_a010_t10_s00
+budget 4
+lambda 0.0001
+objective -128472
+# period symbol long short
+0 NVDA 3 0
+0 AVGO 1 0
+1 MSFT 1 0
+1 TSLA 2 0
+1 WMT 0 1
+2 AAPL 0 3
+2 MSFT 1 0
+3 MSFT 0 1
+3 GOOG 1 0
+3 TSLA 1 0
+3 AVGO 1 0
+4 MSFT 0 1
+4 AMZN 0 1
+4 META 1 0
+4 TSLA 0 1
+5 AAPL 0 1
+5 MSFT 0 1
+5 TSLA 2 0
+6 AAPL 1 0
+6 AMZN 1 0
+6 TSLA 1 0
+6 AVGO 0 1
+7 AAPL 0 1
+7 GOOGL 0 1
+7 AMZN 1 0
+7 WMT 0 1
+8 AAPL 0 1
+8 MSFT 0 1
+8 GOOGL 0 1
+8 WMT 1 0
+9 GOOG 1 0
+9 GOOGL 0 1
