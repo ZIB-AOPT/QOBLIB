@@ -35,9 +35,9 @@ while simultaneously yielding dual bottleneck shadow prices $w_e$ at zero extra 
   LP (`highs-ds`), top `16` are polished to exact local optimality, and the winner's exact
   integer multicommodity flows are certified via HiGHS MILP (`scipy.optimize.milp`).
 
-## Results (`network11`–`network23`: 2026-12-16 Deepening Update — 11/11 Improved, 12/13 #1 Including 5 New Strict All-Time #1s)
+## Results (`network11`–`network23`: 2026-12-16 Deepening Update — 13/13 #1 Sweep Including 6 New Strict All-Time #1s)
 
-Using **Cesàro-Dual-Screened Warm-Start HiGHS Simulated Annealing + ILS (v5)** (`99.6–99.75%` exact zero-false-negative weak-duality rejection in C + persistent warm-start HiGHS Dual Simplex + exact HiGHS MILP integral flow certification, zero reference leakage), all 11 open instances (`network13`–`network23`) improved substantially over our initial submission (`12/13` `#1` overall including **5 brand-new strict All-Time #1 records** beating PR `#112` on `network16`, `network20`, `network21`, `network22`, and `network23`):
+Using **Cesàro-Dual-Screened Warm-Start HiGHS Simulated Annealing + ILS (v5)** (`99.6–99.75%` exact zero-false-negative weak-duality rejection in C + persistent warm-start HiGHS Dual Simplex + exact HiGHS MILP integral flow certification, zero reference leakage), all 11 open instances (`network13`–`network23`) improved substantially over our initial submission (`13/13` `#1` undefeated sweep across all submitted instances, including **6 brand-new strict All-Time #1 records** beating PR `#112` on `network16`, `network19`, `network20`, `network21`, `network22`, and `network23`):
 
 | Instance | Prior `main` BKV | Prior PR `#112` | **Axyndra Verified `z`** | Outcome vs All Open PRs |
 |---|---:|---:|---:|---|
@@ -49,7 +49,7 @@ Using **Cesàro-Dual-Screened Warm-Start HiGHS Simulated Annealing + ILS (v5)** 
 | `network16` | 397,908 | 393,462 | **391,534** | **NEW SOLE `#1` (`-1,928` vs `#112`, `-6,374` vs `main`)** |
 | `network17` | 437,000 | 428,736 | **428,736** | **Matched `#1`** (`-8,264` vs `main`) |
 | `network18` | 473,375 | 463,122 | **463,122** | **Matched `#1` (`-10,253` vs `main`)** |
-| `network19` | 492,924 | 477,596 | **478,369** | `-14,555` vs `main` (`+773` vs `#112`) |
+| `network19` | 492,924 | 477,596 | **477,241** | **NEW SOLE `#1` (`-355` vs `#112`, `-15,683` vs `main`)** |
 | `network20` | 528,528 | 505,743 | **505,189** | **NEW SOLE `#1` (`-554` vs `#112`, `-23,339` vs `main`)** |
 | `network21` | 569,273 | 549,229 | **549,040** | **NEW SOLE `#1` (`-189` vs `#112`, `-20,233` vs `main`)** |
 | `network22` | 618,135 | 595,467 | **593,106** | **NEW SOLE `#1` (`-2,361` vs `#112`, `-25,029` vs `main`)** |

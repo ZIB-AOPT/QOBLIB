@@ -10,7 +10,7 @@ This directory contains the submission for the problem **network19**.
 | Date | 2026-12-16 |
 | ====== |  |
 | Reference | https://doi.org/10.5281/zenodo.24962918 |
-| Best Objective Value | 478369 |
+| Best Objective Value | 477241 |
 | Optimality Bound | N/A |
 | ====== |  |
 | Modeling Approach | Reference integer multicommodity flow model of d3ver0int.zpl, decomposed into a topology search over strongly connected 2-in/2-out digraphs using exact LP strong duality on GPU followed by exact HiGHS LP re-ranking/polishing and HiGHS MILP integral flow certification. |
@@ -32,11 +32,11 @@ This directory contains the submission for the problem **network19**.
 | ====== |  |
 | Hardware Specifications | NVIDIA DGX Spark Grace ARM CPU (16-20 cores for Cesaro-Dual-Screened Warm-HiGHS SA + HiGHS MILP) + prior RTX 4090 GPU Primal-Dual PT basin seeds. |
 | ====== |  |
-| Total Runtime | 1050.80 |
-| Time to Solution | 1050.80 |
-| CPU Runtime | 960.80 |
+| Total Runtime | 1630.80 |
+| Time to Solution | 1630.80 |
+| CPU Runtime | 1540.80 |
 | GPU Runtime | 90.00 |
 | QPU Runtime | N/A |
 | Other HW Runtime | N/A |
 | ====== |  |
-| Remarks | 2026-12-16 v10 Exhaustive All-594 Lift (from our own #1 network18=463,122) + Bottleneck-3-Cycle Polish: 481,949 -> 478,369 (-3,580 improvement, beating main 492,924 by -14,555, +773 vs PR #112 477,596). Zero reference leakage. All d3ver0int.zpl constraints independently verified. |
+| Remarks | 2026-12-16 v20 Exact-HiGHS Ultra-Tight Steepest-Descent Tabu Ridge Walker (tenure=4, non-backtracking contour walk across 8-opt moat + exhaustive Bottleneck-3-Cycle/QAP polish): 478,369 -> 477,241 (-1,128 further, beating PR #112 477,596 by -355 for NEW SOLE #1, beating main 492,924 by -15,683). Zero reference leakage. All d3ver0int.zpl constraints independently verified. |
