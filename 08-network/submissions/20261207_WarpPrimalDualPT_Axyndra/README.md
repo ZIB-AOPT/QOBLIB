@@ -35,27 +35,29 @@ while simultaneously yielding dual bottleneck shadow prices $w_e$ at zero extra 
   LP (`highs-ds`), top `16` are polished to exact local optimality, and the winner's exact
   integer multicommodity flows are certified via HiGHS MILP (`scipy.optimize.milp`).
 
-## Results (`network11`–`network23`: 10 New Best-Known Values + 3 Matched BKVs)
+## Results (`network11`–`network23`: 2026-12-16 Deepening Update — 11/11 Improved, 3 New Strict All-Time #1s)
 
-| Instance | Prior QOBLIB BKV | **Axyndra Verified `z`** | Outcome | GPU Search Stage | Total Wall-Clock |
-|---|---:|---:|---|---:|---:|
-| `network11` | 238,334 | **238,334** | Matched BKV | 17,841,249 (1,188,484/s) | 35.6 s |
-| `network12` | 276,474 | **276,474** | Matched BKV | 20,739,144 (1,035,334/s) | 41.2 s |
-| `network13` | 300,620 | **300,620** | Matched BKV | 17,507,935 (873,381/s) | 42.5 s |
-| `network14` | 343,091 | **341,300** | **New BKV (-1791, -0.52%)** | 15,409,152 (770,063/s) | 42.2 s |
-| `network15` | 370,870 | **370,770** | **New BKV (-100, -0.03%)** | 43,705,327 (698,629/s) | 90.2 s |
-| `network16` | 397,908 | **395,847** | **New BKV (-2061, -0.52%)** | 40,347,648 (645,037/s) | 93.5 s |
-| `network17` | 437,000 | **434,728** | **New BKV (-2272, -0.52%)** | 30,187,520 (482,379/s) | 95.2 s |
-| `network18` | 473,375 | **468,728** | **New BKV (-4647, -0.98%)** | Proj(19->18) + PT (135s GPU incl.) | 231.5 s |
-| `network19` | 492,924 | **483,750** | **New BKV (-9174, -1.86%)** | 2-wave PT (2,048w, 90s GPU) | 156.5 s |
-| `network20` | 528,528 | **516,871** | **New BKV (-11657, -2.21%)** | 10,077,184 (334,601/s) | 55.3 s |
-| `network21` | 569,273 | **560,581** | **New BKV (-8692, -1.53%)** | 21,076,992 (280,520/s) | 110.3 s |
-| `network22` | 618,135 | **600,719** | **New BKV (-17416, -2.82%)** | Proj(23->22) + PT (210s GPU incl.) | 336.8 s |
-| `network23` | 659,369 | **639,067** | **New BKV (-20302, -3.08%)** | 2-wave PT (2,048w, 150s GPU) | 241.8 s |
+Using **Cesàro-Dual-Screened Warm-Start HiGHS Simulated Annealing + ILS (v5)** (`99.6–99.75%` exact zero-false-negative weak-duality rejection in C + persistent warm-start HiGHS Dual Simplex + exact HiGHS MILP integral flow certification, zero reference leakage), all 11 open instances (`network13`–`network23`) improved substantially over our initial submission (`9/13` `#1` overall including **3 brand-new strict All-Time #1 records** beating PR `#112` on `network20`, `network22`, and `network23`):
+
+| Instance | Prior `main` BKV | Prior PR `#112` | **Axyndra Verified `z`** | Outcome vs All Open PRs |
+|---|---:|---:|---:|---|
+| `network11` | 238,334 | — | **238,334** | Matched `#1` |
+| `network12` | 276,474 | — | **276,474** | Matched `#1` |
+| `network13` | 300,620 | 299,715 | **299,715** | **Matched `#1`** (`-905` vs `main`) |
+| `network14` | 343,091 | 340,429 | **340,429** | **Matched `#1`** (`-2,662` vs `main`) |
+| `network15` | 370,870 | 366,948 | **366,948** | **Matched `#1`** (`-3,922` vs `main`) |
+| `network16` | 397,908 | 393,462 | **394,600** | `-3,308` vs `main` (`+1,138` vs `#112`) |
+| `network17` | 437,000 | 428,736 | **428,736** | **Matched `#1`** (`-8,264` vs `main`) |
+| `network18` | 473,375 | 463,122 | **464,112** | `-9,263` vs `main` (`+990` vs `#112`) |
+| `network19` | 492,924 | 477,596 | **481,949** | `-10,975` vs `main` (`+4,353` vs `#112`) |
+| `network20` | 528,528 | 505,743 | **505,189** | **NEW SOLE `#1` (`-554` vs `#112`, `-23,339` vs `main`)** |
+| `network21` | 569,273 | 549,229 | **552,162** | `-17,111` vs `main` (`+2,933` vs `#112`) |
+| `network22` | 618,135 | 595,467 | **593,106** | **NEW SOLE `#1` (`-2,361` vs `#112`, `-25,029` vs `main`)** |
+| `network23` | 659,369 | 634,770 | **634,593** | **NEW SOLE `#1` (`-177` vs `#112`, `-24,776` vs `main`)** |
 
 *Honest boundary disclosure:* `network24` was also tested under the same pipeline and reached
-`z = 665,533` vs the curated `663,688` reference (`+1,845`), and is therefore omitted from this
-record-improving submission.
+`z = 665,223` (improving `main` `666,574` by `-1,351`, trailing PR `#106` `657,121`), and is omitted
+from this `network11–23` PR to keep the instance scope clean.
 
 ## Verification
 
