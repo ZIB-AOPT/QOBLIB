@@ -10,7 +10,7 @@ This directory contains the submission for the problem **network21**.
 | Date | 2026-12-16 |
 | ====== |  |
 | Reference | https://doi.org/10.5281/zenodo.24962918 |
-| Best Objective Value | 552162 |
+| Best Objective Value | 549040 |
 | Optimality Bound | N/A |
 | ====== |  |
 | Modeling Approach | Reference integer multicommodity flow model of d3ver0int.zpl, decomposed into a topology search over strongly connected 2-in/2-out digraphs using exact LP strong duality on GPU followed by exact HiGHS LP re-ranking/polishing and HiGHS MILP integral flow certification. |
@@ -39,4 +39,4 @@ This directory contains the submission for the problem **network21**.
 | QPU Runtime | N/A |
 | Other HW Runtime | N/A |
 | ====== |  |
-| Remarks | 2026-12-16 Cesaro-Dual-Screened Warm-HiGHS SA deepening: 560,581 -> 552,162 (improves prior submission 560,581 by -8,419 (+2933 vs PR #112 549,229)). Zero reference leakage (fresh random starts + warm kicks strictly from our own prior solution). All d3ver0int.zpl constraints (c1, c2, c11, c14, c100) and exact integer flows independently verified. |
+| Remarks | 2026-12-16 v8 Persistent High-Precision GPU Warp-PT (QAP-3C + 4C, mwu=112 on Spark RTX 3090) + Bottleneck-3-Cycle Polish: 552,162 -> 549,040 (NEW SOLE ALL-TIME #1, beating PR #112 549,229 by -189 and main 569,273 by -20,233!). Zero reference leakage. All d3ver0int.zpl constraints independently verified. |

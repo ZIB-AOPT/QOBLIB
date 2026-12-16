@@ -35,9 +35,9 @@ while simultaneously yielding dual bottleneck shadow prices $w_e$ at zero extra 
   LP (`highs-ds`), top `16` are polished to exact local optimality, and the winner's exact
   integer multicommodity flows are certified via HiGHS MILP (`scipy.optimize.milp`).
 
-## Results (`network11`–`network23`: 2026-12-16 Deepening Update — 11/11 Improved, 3 New Strict All-Time #1s)
+## Results (`network11`–`network23`: 2026-12-16 Deepening Update — 11/11 Improved, 12/13 #1 Including 5 New Strict All-Time #1s)
 
-Using **Cesàro-Dual-Screened Warm-Start HiGHS Simulated Annealing + ILS (v5)** (`99.6–99.75%` exact zero-false-negative weak-duality rejection in C + persistent warm-start HiGHS Dual Simplex + exact HiGHS MILP integral flow certification, zero reference leakage), all 11 open instances (`network13`–`network23`) improved substantially over our initial submission (`9/13` `#1` overall including **3 brand-new strict All-Time #1 records** beating PR `#112` on `network20`, `network22`, and `network23`):
+Using **Cesàro-Dual-Screened Warm-Start HiGHS Simulated Annealing + ILS (v5)** (`99.6–99.75%` exact zero-false-negative weak-duality rejection in C + persistent warm-start HiGHS Dual Simplex + exact HiGHS MILP integral flow certification, zero reference leakage), all 11 open instances (`network13`–`network23`) improved substantially over our initial submission (`12/13` `#1` overall including **5 brand-new strict All-Time #1 records** beating PR `#112` on `network16`, `network20`, `network21`, `network22`, and `network23`):
 
 | Instance | Prior `main` BKV | Prior PR `#112` | **Axyndra Verified `z`** | Outcome vs All Open PRs |
 |---|---:|---:|---:|---|
@@ -46,17 +46,17 @@ Using **Cesàro-Dual-Screened Warm-Start HiGHS Simulated Annealing + ILS (v5)** 
 | `network13` | 300,620 | 299,715 | **299,715** | **Matched `#1`** (`-905` vs `main`) |
 | `network14` | 343,091 | 340,429 | **340,429** | **Matched `#1`** (`-2,662` vs `main`) |
 | `network15` | 370,870 | 366,948 | **366,948** | **Matched `#1`** (`-3,922` vs `main`) |
-| `network16` | 397,908 | 393,462 | **394,600** | `-3,308` vs `main` (`+1,138` vs `#112`) |
+| `network16` | 397,908 | 393,462 | **391,534** | **NEW SOLE `#1` (`-1,928` vs `#112`, `-6,374` vs `main`)** |
 | `network17` | 437,000 | 428,736 | **428,736** | **Matched `#1`** (`-8,264` vs `main`) |
-| `network18` | 473,375 | 463,122 | **464,112** | `-9,263` vs `main` (`+990` vs `#112`) |
-| `network19` | 492,924 | 477,596 | **481,949** | `-10,975` vs `main` (`+4,353` vs `#112`) |
+| `network18` | 473,375 | 463,122 | **463,122** | **Matched `#1` (`-10,253` vs `main`)** |
+| `network19` | 492,924 | 477,596 | **478,369** | `-14,555` vs `main` (`+773` vs `#112`) |
 | `network20` | 528,528 | 505,743 | **505,189** | **NEW SOLE `#1` (`-554` vs `#112`, `-23,339` vs `main`)** |
-| `network21` | 569,273 | 549,229 | **552,162** | `-17,111` vs `main` (`+2,933` vs `#112`) |
+| `network21` | 569,273 | 549,229 | **549,040** | **NEW SOLE `#1` (`-189` vs `#112`, `-20,233` vs `main`)** |
 | `network22` | 618,135 | 595,467 | **593,106** | **NEW SOLE `#1` (`-2,361` vs `#112`, `-25,029` vs `main`)** |
 | `network23` | 659,369 | 634,770 | **634,593** | **NEW SOLE `#1` (`-177` vs `#112`, `-24,776` vs `main`)** |
 
 *Honest boundary disclosure:* `network24` was also tested under the same pipeline and reached
-`z = 665,223` (improving `main` `666,574` by `-1,351`, trailing PR `#106` `657,121`), and is omitted
+`z = 661,858` (improving `main` `666,574` by `-4,716`, trailing PR `#106` `657,121`), and is omitted
 from this `network11–23` PR to keep the instance scope clean.
 
 ## Verification

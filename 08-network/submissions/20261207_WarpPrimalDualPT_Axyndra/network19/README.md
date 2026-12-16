@@ -10,7 +10,7 @@ This directory contains the submission for the problem **network19**.
 | Date | 2026-12-16 |
 | ====== |  |
 | Reference | https://doi.org/10.5281/zenodo.24962918 |
-| Best Objective Value | 481949 |
+| Best Objective Value | 478369 |
 | Optimality Bound | N/A |
 | ====== |  |
 | Modeling Approach | Reference integer multicommodity flow model of d3ver0int.zpl, decomposed into a topology search over strongly connected 2-in/2-out digraphs using exact LP strong duality on GPU followed by exact HiGHS LP re-ranking/polishing and HiGHS MILP integral flow certification. |
@@ -39,4 +39,4 @@ This directory contains the submission for the problem **network19**.
 | QPU Runtime | N/A |
 | Other HW Runtime | N/A |
 | ====== |  |
-| Remarks | 2026-12-16 Cesaro-Dual-Screened Warm-HiGHS SA deepening: 483,750 -> 481,949 (improves prior submission 483,750 by -1,801 (+4353 vs PR #112 477,596)). Zero reference leakage (fresh random starts + warm kicks strictly from our own prior solution). All d3ver0int.zpl constraints (c1, c2, c11, c14, c100) and exact integer flows independently verified. |
+| Remarks | 2026-12-16 v10 Exhaustive All-594 Lift (from our own #1 network18=463,122) + Bottleneck-3-Cycle Polish: 481,949 -> 478,369 (-3,580 improvement, beating main 492,924 by -14,555, +773 vs PR #112 477,596). Zero reference leakage. All d3ver0int.zpl constraints independently verified. |
