@@ -1,8 +1,8 @@
-# Axyndra Research Q07-E008 Spectral-Factor-LP + GPU-Exact-Polish + Chain-DP + LNS (NVIDIA GeForce RTX 4090)
+# Axyndra Research Q07-E011 Crown192 GPU-PT + Exact CP-SAT Multi-Day LNS (NVIDIA GeForce RTX 4090)
 instance po_a200_t10_s02
 budget 50
 lambda 0.000001
-objective -1430666
+objective -1430705
 # period symbol long short
 0 CRM 3 0
 0 AMD 3 0
@@ -132,10 +132,10 @@ objective -1430666
 7 HD 3 0
 7 NFLX 0 3
 7 ABBV 0 3
-7 CRM 0 2
+7 CRM 0 3
 7 BX 3 0
 7 ADBE 0 3
-7 PLTR 0 3
+7 PLTR 0 2
 7 LOW 3 0
 7 SCHW 3 0
 7 MU 3 0
@@ -144,14 +144,13 @@ objective -1430666
 7 CMI 3 0
 8 AAPL 0 3
 8 NVDA 0 3
-8 CRM 0 2
+8 CRM 0 3
 8 ABT 0 3
 8 ADBE 0 3
 8 BKNG 0 3
 8 UBER 0 3
 8 SCHW 2 0
 8 PANW 0 3
-8 CRWD 0 1
 8 INTC 0 3
 8 DELL 3 0
 8 MMM 3 0

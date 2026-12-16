@@ -1,8 +1,8 @@
-# Axyndra Research Q07-E009B Portfolio-v2 Deepened Spectral-LP + Block-Gibbs-PT + Triplet/Window (NVIDIA GeForce RTX 4090)
+# Axyndra Q07-E011e Unconditioned-Viterbi + Full-Horizon RTX 4090 PT (obj=-15251)
 instance po_a050_t10_s01
 budget 20
 lambda 0.01
-objective -10614
+objective -15251
 # period symbol long short
 0 TSLA 0 1
 0 V 0 3
@@ -50,24 +50,19 @@ objective -10614
 2 ADBE 1 0
 2 CAT 0 2
 3 AAPL 0 1
-3 MSFT 0 1
-3 AMZN 1 0
+3 TSLA 1 0
+3 JPM 1 0
 3 V 1 0
-3 XOM 1 0
-3 MA 0 1
-3 HD 0 1
-3 NFLX 1 0
+3 UNH 0 1
+3 COST 0 1
+3 HD 0 2
+3 JNJ 0 1
 3 BAC 0 1
-3 KO 2 0
+3 KO 3 0
 3 MRK 1 0
-3 ACN 0 1
-3 MS 1 0
-3 BX 0 1
-3 ISRG 0 1
-3 LIN 1 0
 3 IBM 1 0
-3 MCD 0 1
-3 CAT 1 0
+3 MCD 0 3
+3 GS 2 0
 4 NVDA 1 0
 4 MSFT 0 1
 4 TSLA 1 0
@@ -88,3 +83,35 @@ objective -10614
 4 GE 0 1
 4 GS 1 0
 4 CAT 1 0
+5 AMZN 1 0
+5 AVGO 0 1
+5 JPM 1 0
+5 V 0 1
+5 XOM 1 0
+5 MA 0 1
+5 COST 1 0
+5 ABBV 3 0
+5 TMUS 1 0
+5 CSCO 0 1
+5 AXP 0 1
+5 MS 1 0
+5 IBM 1 0
+5 PEP 1 0
+5 ABT 0 1
+5 GE 1 0
+5 CAT 0 1
+6 AAPL 0 1
+6 MSFT 0 1
+6 AMZN 1 0
+6 AVGO 1 0
+6 XOM 1 0
+6 PG 0 1
+6 NFLX 0 1
+6 JNJ 1 0
+6 ABBV 0 3
+6 CSCO 0 1
+6 LIN 2 0
+6 PEP 1 0
+6 MCD 0 1
+6 GS 0 2
+6 PM 1 0

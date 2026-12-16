@@ -10,12 +10,15 @@ against `ZIB-AOPT/QOBLIB/main`**:
   - **16 proven optimal** (`lambda = 0`, exact multi-period HiGHS MILP, `Optimality Bound == Best Objective Value`).
   - **80 strict improvements** and **48 exact matches** relative to the best objective reported across
     all open `06-portfolio` PRs (`#64`, `#87`, `#92`, `#105`), with margins up to **`-986,875`** on `a400_t15_s01_b100_l1e-02`.
-- **All 64 `a050` Instances (`64/64` undefeated vs `main`):**
+- **All 64 `a050` Instances (`64/64` undefeated vs `main` AND all open PRs as of 2026-12-16):**
   - **8 proven optimal** (`lambda = 0`, exact HiGHS MILP).
-  - **19 strict improvements over `main` BKV** (by up to **`-53,469`**) and **45 exact matches to `main`**.
-  - Against all open PRs (`#64`, `#87`, `#105`): **4 strict All-Time #1 improvements** + **56 exact matches**
-    (`56/56` undefeated across all $\lambda \le 0.001$), and 4 high-risk (`l1e-02`) instances that strictly beat `main`
-    by `-8,366` to `-43,179` while trailing PR `#105` by `+991` to `+4,742` (disclosed transparently below).
+  - **2026-12-16 Deepening Update (192/192 undefeated across all open PRs `#64`, `#87`, `#92`, `#105`, `#121`):**
+    - `a200_t10_s02_b050_l1e-06`: `-1,430,666 -> -1,430,705` (matches `#1`, restoring `128/128` undefeated on `a200`/`a400`).
+    - `a050_t10_s01_b020_l1e-02`: `-10,614 -> -15,251` (**new strict #1**, `-3,646` vs PR `#105` `-11,605`).
+    - `a050_t10_s00_b020_l1e-02`: `-50,115 -> -51,437` (**new strict #1**, `-8` vs PR `#105` `-51,429`).
+    - `a050_t10_s02_b020_l1e-02`: `-65,697 -> -70,439` (matches `#1` vs PR `#105`).
+    - `a050_t15_s02_b020_l1e-02`: `-83,801 -> -87,166` (**new strict #1**, `-954` vs PR `#105` `-86,212`).
+    - Method: Unconditioned-Pool & Synthetic Multi-Day Zero-Turnover Highway GPU Viterbi + Spectral-Factor-LP Hybrid (zero reference leakage; independently verified in exact rational arithmetic).
 - **Zero reference leakage:** Every instance is solved strictly from the raw `stock_prices.txt.gz` and
   `covariance_matrices.txt.gz` files. Any multi-stage Portfolio v2 deepening (`# Runs > 1`) is seeded strictly from
   our own prior zero-leakage solutions and reports full inclusive wall-clock runtimes.
