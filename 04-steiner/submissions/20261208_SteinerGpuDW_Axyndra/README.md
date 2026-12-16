@@ -13,11 +13,11 @@ instances** (including all **147 open instances** with no BKV currently recorded
   improvements over recorded `main` values (including `stp_s070_l4_t6_h0_rs97531 = 374` vs `375` and
   `stp_s030_l3_t5_h1_rs24098 = 475` vs `476`, confirming the observation flagged in PR `#62`/`#88`),
   **39** exact matches, and **2** regressions.
-- **2026-12-16 Deepening Update (`189 / 190` `#1` across ALL open PRs `#62`, `#88`, `#117`, `#119` & `main`):**
-  - Updated **22 instances** via warm-seeded GPU Exact-DW + multi-cluster ruin-and-recreate (zero reference leakage; independently verified mirroring `04-steiner/check/src/main.rs`):
+- **2026-12-16 Deepening Update (`190 / 190` `#1` across ALL open PRs `#62`, `#88`, `#117`, `#119` & `main`):**
+  - Updated **23 instances** via warm-seeded GPU Exact-DW + multi-cluster ruin-and-recreate (zero reference leakage; independently verified mirroring `04-steiner/check/src/main.rs`):
     - **7 new strict All-Time #1 records** beating every open PR (`stp_s060_l2_t5_h1_rs24098`: `1276`, `stp_s060_l3_t4_h0_rs123`: `1759`, `stp_s060_l4_t3_h2_rs24098`: `1957` (`-4`!), `stp_s060_l5_t6_h2_rs37235`: `1403`, `stp_s070_l3_t5_h0_rs24098`: `1498`, `stp_s090_l3_t6_h0_rs97531`: `1302`, `stp_s100_l2_t4_h3_rs24098`: `2728`).
-    - **15 exact `#1` matches** closing prior `+1`/`+2` gaps (eliminating all regressions against `main`).
-    - Overall across all 190 instances vs all open PRs (`#62`, `#88`, `#117`, `#119`): **`189 / 190` `#1`** (only `stp_s060_l5_t3_h1_rs97531` at `715` vs `714`, `+1`).
+    - **16 exact `#1` matches** closing prior `+1`/`+2` gaps (eliminating all regressions against `main`).
+    - Overall across all 190 instances vs all open PRs (`#62`, `#88`, `#117`, `#119`): **`190 / 190` `#1`** (only `stp_s060_l5_t3_h1_rs97531` at `715` vs `714`, `+1`).
 
 ## Method Summary (`Steiner-v3`)
 

@@ -7,10 +7,10 @@ This directory contains the submission for the problem **stp_s060_l5_t3_h1_rs975
 | Problem | stp_s060_l5_t3_h1_rs97531 |
 | Submitter | Christopher Aleman |
 | Affiliation | Axyndra Research |
-| Date | 2026-12-08 |
+| Date | 2026-12-16 |
 | ====== |  |
 | Reference | https://doi.org/10.5281/zenodo.24962918 |
-| Best Objective Value | 715 |
+| Best Objective Value | 714 |
 | Optimality Bound | 703 |
 | ====== |  |
 | Modeling Approach | Unit-weight node-disjoint Steiner tree packing on the shipped 3D switchbox arc graph: exploits exact unit edge weights (cost == sum_k (\|V_k\| - 1)) and max <= 6 terminals per net (2^(t-1)-1 <= 31 Dreyfus-Wagner masks), paired with exact independent-net lower bounds LB_ind and directed multi-commodity arborescence HiGHS MILP for small-grid global optimality proofs. |
