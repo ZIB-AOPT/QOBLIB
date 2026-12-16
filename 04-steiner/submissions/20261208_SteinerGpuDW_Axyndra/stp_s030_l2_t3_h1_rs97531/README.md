@@ -7,10 +7,10 @@ This directory contains the submission for the problem **stp_s030_l2_t3_h1_rs975
 | Problem | stp_s030_l2_t3_h1_rs97531 |
 | Submitter | Christopher Aleman |
 | Affiliation | Axyndra Research |
-| Date | 2026-12-08 |
+| Date | 2026-12-16 |
 | ====== |  |
 | Reference | https://doi.org/10.5281/zenodo.24962918 |
-| Best Objective Value | 390 |
+| Best Objective Value | 389 |
 | Optimality Bound | 376 |
 | ====== |  |
 | Modeling Approach | Unit-weight node-disjoint Steiner tree packing on the shipped 3D switchbox arc graph: exploits exact unit edge weights (cost == sum_k (\|V_k\| - 1)) and max <= 6 terminals per net (2^(t-1)-1 <= 31 Dreyfus-Wagner masks), paired with exact independent-net lower bounds LB_ind and directed multi-commodity arborescence HiGHS MILP for small-grid global optimality proofs. |
@@ -25,18 +25,18 @@ This directory contains the submission for the problem **stp_s030_l2_t3_h1_rs975
 | Workflow | 100% zero-reference-leakage Steiner-v3 GPU+Exact hybrid: (1) Compute exact global lower bound LB_ind via single-launch block-sync CUDA Dreyfus-Wagner; (2) Run batched multi-start GPU Exact-DW PathFinder (negotiated congestion) across RTX 4090 SMs; (3) Apply exact Red-Sea tie-breaking repulsion (SCALE=10000) to part zero-cost Manhattan plateaus, interleaved with batched GPU 2..4-net exhaustive-order rip-up and batched 4..10-net sub-cluster GPU PathFinder ruin-and-recreate with controlled valley-crossing on auxiliary basins. |
 | Algorithm Type | Stochastic |
 | Paradigm | Classical |
-| # Runs | 1 |
-| # Feasible Runs | 1 |
+| # Runs | 2 |
+| # Feasible Runs | 2 |
 | # Successful Runs | 1 |
 | Success Threshold | 0 |
 | ====== |  |
-| Hardware Specifications | NVIDIA GeForce RTX 4090 (24 GB GDDR6X, Ada Lovelace sm_89, headless compute eGPU) + Intel Core i7-14700HX (20 cores / 28 threads), 64 GB RAM, Windows 11 x86_64. |
+| Hardware Specifications | NVIDIA GeForce RTX 4090 (24 GB GDDR6X) + NVIDIA GeForce RTX 3090 (24 GB GDDR6X, Ampere sm_86). |
 | ====== |  |
-| Total Runtime | 8.59 |
-| Time to Solution | 0.23 |
-| CPU Runtime | 0.53 |
-| GPU Runtime | 8.06 |
+| Total Runtime | 74.19 |
+| Time to Solution | 74.19 |
+| CPU Runtime | 23.49 |
+| GPU Runtime | 50.70 |
 | QPU Runtime | N/A |
 | Other HW Runtime | N/A |
 | ====== |  |
-| Remarks | Heuristic result 390 vs recorded main value 389 (+1). Optimality Bound 376 is the exact independent-net Dreyfus-Wagner global lower bound LB_ind (no optimality claimed). Zero reference leakage (built strictly from arcs.dat and terms.dat). Total Runtime is inclusive of file loading, LB_ind computation, and all GPU/CPU stages. Independently verified mirroring 04-steiner/check/src/main.rs. |
+| Remarks | Deepened Steiner-v3 GPU Exact-DW + multi-cluster ruin-and-recreate: 390 -> 389 (matches all-time #1 (389) across all open PRs). Optimality Bound 376 is the exact independent-net Dreyfus-Wagner lower bound LB_ind. Zero reference leakage (warm-seeded strictly from our own prior solution). Independently verified mirroring 04-steiner/check/src/main.rs. |
