@@ -2,7 +2,7 @@
 
 Raw samples from the quantum stage of BloqSeed on two IBM Heron processors, `ibm_kingston` and `ibm_fez`, for odd N = 21-67 (13 instances).
 
-Reference: ARXIV_URL_TO_BE_ADDED
+Reference: https://arxiv.org/abs/2612.22202
 
 ## Method
 

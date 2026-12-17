@@ -9,7 +9,7 @@ This directory contains the submission for the problem **labs041**.
 | Affiliation | Bloq Quantum, Bloq Quantum |
 | Date | 2026-12-17 |
 | ====== |  |
-| Reference | ARXIV_URL_TO_BE_ADDED |
+| Reference | https://arxiv.org/abs/2612.22202 |
 | Best Objective Value | 172 |
 | Optimality Bound | N/A |
 | ====== |  |
