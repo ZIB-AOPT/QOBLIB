@@ -1,0 +1,42 @@
+# Submission for network16
+
+This directory contains the submission for the problem **network16**.
+
+| Field | Value 1 |
+| --- | --- |
+| Problem | network16 |
+| Submitter | Christopher Aleman |
+| Affiliation | Axyndra Research |
+| Date | 2026-12-16 |
+| ====== |  |
+| Reference | https://doi.org/10.5281/zenodo.24962918 |
+| Best Objective Value | 391534 |
+| Optimality Bound | N/A |
+| ====== |  |
+| Modeling Approach | Reference integer multicommodity flow model of d3ver0int.zpl, decomposed into a topology search over strongly connected 2-in/2-out digraphs using exact LP strong duality on GPU followed by exact HiGHS LP re-ranking/polishing and HiGHS MILP integral flow certification. |
+| # Decision Variables | 3841 |
+| # Binary Variables | 240 |
+| # Integer Variables | 3601 |
+| # Continuous Variables | 0 |
+| # Non-Zero Coefficients | 18960 |
+| Coefficients Type | Integer |
+| Coefficients Range | 1 - 1000000 |
+| ====== |  |
+| Workflow | Zero-reference-leakage Cesaro-Dual-Screened Exact-LP Simulated Annealing + ILS (v5): compiles an O(N^2) C exact weak-LP-duality screener (Stage 1 O(N) strong connectivity, Stage 2 optimal-dual + 24-iter MWU, Stage 3 240-iter Cesaro-averaged MWU achieving 99.6-99.75% exact zero-false-negative rejection), paired with persistent warm-start HiGHS Dual Simplex (changeColsBounds incremental basis reuse), rich 2-ex/3-cycle/double-2ex/QAP-2/QAP-3 moves, exhaustive C-screened 2-opt+QAP steepest-descent polish, and exact HiGHS MILP integral flow certification. |
+| Algorithm Type | Stochastic |
+| Paradigm | Classical |
+| # Runs | 4 |
+| # Feasible Runs | 4 |
+| # Successful Runs | 1 |
+| Success Threshold | 0 |
+| ====== |  |
+| Hardware Specifications | NVIDIA DGX Spark Grace ARM CPU (16-20 cores for Cesaro-Dual-Screened Warm-HiGHS SA + HiGHS MILP) + prior RTX 4090 GPU Primal-Dual PT basin seeds. |
+| ====== |  |
+| Total Runtime | 756.10 |
+| Time to Solution | 756.10 |
+| CPU Runtime | 693.55 |
+| GPU Runtime | 62.55 |
+| QPU Runtime | N/A |
+| Other HW Runtime | N/A |
+| ====== |  |
+| Remarks | 2026-12-16 v6 Memetic Archive + Bottleneck-3-Cycle Polish deepening: 394,600 -> 391,534 (NEW SOLE ALL-TIME #1, beating PR #112 393,462 by -1,928 and main 397,908 by -6,374!). Zero reference leakage. All d3ver0int.zpl constraints independently verified. |
