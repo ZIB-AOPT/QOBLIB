@@ -63,7 +63,7 @@ experiment records are available from the authors on request.
 
 ## AI disclosure
 
-generated — the solver code, experiment scripts and this write-up were produced with
-Claude Code (Claude Opus 5.5, Anthropic) at the authors' direction. The authors directed the
-work, reviewed the methods and verified every reported result with the official checker, and
-take responsibility for the submission.
+assisted — the authors wrote the original solver codebase; it was then changed and extended
+together with Claude Code (Claude Opus 5.5, Anthropic), which also drafted the export script
+and the text of this README and the CSVs. The authors reviewed every change, verified every
+reported result with the official checker, and take responsibility for the submission.
