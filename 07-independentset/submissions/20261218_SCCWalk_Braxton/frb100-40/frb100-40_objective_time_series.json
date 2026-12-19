@@ -1,0 +1,766 @@
+[
+  [
+    {
+      "Time": 0.0288305,
+      "Incumbent": 67
+    },
+    {
+      "Time": 0.0290497,
+      "Incumbent": 68
+    },
+    {
+      "Time": 0.0291279,
+      "Incumbent": 69
+    },
+    {
+      "Time": 0.0291684,
+      "Incumbent": 70
+    },
+    {
+      "Time": 0.0291771,
+      "Incumbent": 71
+    },
+    {
+      "Time": 0.0292103,
+      "Incumbent": 72
+    },
+    {
+      "Time": 0.0292378,
+      "Incumbent": 73
+    },
+    {
+      "Time": 0.0292699,
+      "Incumbent": 74
+    },
+    {
+      "Time": 0.0294018,
+      "Incumbent": 75
+    },
+    {
+      "Time": 0.0294195,
+      "Incumbent": 76
+    },
+    {
+      "Time": 0.0294695,
+      "Incumbent": 77
+    },
+    {
+      "Time": 0.0294938,
+      "Incumbent": 78
+    },
+    {
+      "Time": 0.0295117,
+      "Incumbent": 79
+    },
+    {
+      "Time": 0.0295345,
+      "Incumbent": 80
+    },
+    {
+      "Time": 0.0295832,
+      "Incumbent": 81
+    },
+    {
+      "Time": 0.0296418,
+      "Incumbent": 82
+    },
+    {
+      "Time": 0.0296597,
+      "Incumbent": 83
+    },
+    {
+      "Time": 0.029679,
+      "Incumbent": 84
+    },
+    {
+      "Time": 0.0297086,
+      "Incumbent": 85
+    },
+    {
+      "Time": 0.0297345,
+      "Incumbent": 86
+    },
+    {
+      "Time": 0.0297651,
+      "Incumbent": 87
+    },
+    {
+      "Time": 0.0298294,
+      "Incumbent": 88
+    },
+    {
+      "Time": 0.0299125,
+      "Incumbent": 89
+    },
+    {
+      "Time": 3.88461,
+      "Incumbent": 90
+    },
+    {
+      "Time": 5.016,
+      "Incumbent": 91
+    },
+    {
+      "Time": 5.01605,
+      "Incumbent": 92
+    },
+    {
+      "Time": 5.33829,
+      "Incumbent": 93
+    },
+    {
+      "Time": 22.5358,
+      "Incumbent": 94
+    },
+    {
+      "Time": 43.5455,
+      "Incumbent": 95
+    },
+    {
+      "Time": 86.499,
+      "Incumbent": 96
+    },
+    {
+      "Time": 791.363,
+      "Incumbent": 97
+    },
+    {
+      "Time": 1800.0,
+      "Incumbent": 97
+    }
+  ],
+  [
+    {
+      "Time": 0.0310013,
+      "Incumbent": 66
+    },
+    {
+      "Time": 0.0310313,
+      "Incumbent": 67
+    },
+    {
+      "Time": 0.0310613,
+      "Incumbent": 68
+    },
+    {
+      "Time": 0.031116,
+      "Incumbent": 69
+    },
+    {
+      "Time": 0.0311449,
+      "Incumbent": 70
+    },
+    {
+      "Time": 0.0311706,
+      "Incumbent": 71
+    },
+    {
+      "Time": 0.0311978,
+      "Incumbent": 72
+    },
+    {
+      "Time": 0.031259,
+      "Incumbent": 73
+    },
+    {
+      "Time": 0.0312918,
+      "Incumbent": 74
+    },
+    {
+      "Time": 0.031327,
+      "Incumbent": 75
+    },
+    {
+      "Time": 0.0313636,
+      "Incumbent": 76
+    },
+    {
+      "Time": 0.0313805,
+      "Incumbent": 77
+    },
+    {
+      "Time": 0.0314069,
+      "Incumbent": 78
+    },
+    {
+      "Time": 0.0315597,
+      "Incumbent": 79
+    },
+    {
+      "Time": 0.0316086,
+      "Incumbent": 80
+    },
+    {
+      "Time": 0.031724,
+      "Incumbent": 81
+    },
+    {
+      "Time": 0.0317433,
+      "Incumbent": 82
+    },
+    {
+      "Time": 0.0318042,
+      "Incumbent": 83
+    },
+    {
+      "Time": 0.0318187,
+      "Incumbent": 84
+    },
+    {
+      "Time": 0.0318362,
+      "Incumbent": 85
+    },
+    {
+      "Time": 0.0318658,
+      "Incumbent": 86
+    },
+    {
+      "Time": 0.0320949,
+      "Incumbent": 87
+    },
+    {
+      "Time": 0.0340623,
+      "Incumbent": 88
+    },
+    {
+      "Time": 0.0451233,
+      "Incumbent": 89
+    },
+    {
+      "Time": 3.75902,
+      "Incumbent": 90
+    },
+    {
+      "Time": 3.76137,
+      "Incumbent": 91
+    },
+    {
+      "Time": 5.50717,
+      "Incumbent": 92
+    },
+    {
+      "Time": 7.01645,
+      "Incumbent": 93
+    },
+    {
+      "Time": 7.01656,
+      "Incumbent": 94
+    },
+    {
+      "Time": 45.0317,
+      "Incumbent": 95
+    },
+    {
+      "Time": 80.1535,
+      "Incumbent": 96
+    },
+    {
+      "Time": 1800.0,
+      "Incumbent": 96
+    }
+  ],
+  [
+    {
+      "Time": 0.0244368,
+      "Incumbent": 66
+    },
+    {
+      "Time": 0.0244607,
+      "Incumbent": 67
+    },
+    {
+      "Time": 0.024483,
+      "Incumbent": 68
+    },
+    {
+      "Time": 0.024491,
+      "Incumbent": 69
+    },
+    {
+      "Time": 0.0245057,
+      "Incumbent": 70
+    },
+    {
+      "Time": 0.0245297,
+      "Incumbent": 71
+    },
+    {
+      "Time": 0.0245565,
+      "Incumbent": 72
+    },
+    {
+      "Time": 0.0245654,
+      "Incumbent": 73
+    },
+    {
+      "Time": 0.0245817,
+      "Incumbent": 74
+    },
+    {
+      "Time": 0.0246036,
+      "Incumbent": 75
+    },
+    {
+      "Time": 0.0246282,
+      "Incumbent": 76
+    },
+    {
+      "Time": 0.0246584,
+      "Incumbent": 77
+    },
+    {
+      "Time": 0.0246815,
+      "Incumbent": 78
+    },
+    {
+      "Time": 0.0247175,
+      "Incumbent": 79
+    },
+    {
+      "Time": 0.0247452,
+      "Incumbent": 80
+    },
+    {
+      "Time": 0.0247772,
+      "Incumbent": 81
+    },
+    {
+      "Time": 0.0249073,
+      "Incumbent": 82
+    },
+    {
+      "Time": 0.0249294,
+      "Incumbent": 83
+    },
+    {
+      "Time": 0.0250913,
+      "Incumbent": 84
+    },
+    {
+      "Time": 0.0251155,
+      "Incumbent": 85
+    },
+    {
+      "Time": 0.0251392,
+      "Incumbent": 86
+    },
+    {
+      "Time": 0.0253116,
+      "Incumbent": 87
+    },
+    {
+      "Time": 0.0253615,
+      "Incumbent": 88
+    },
+    {
+      "Time": 0.0254352,
+      "Incumbent": 89
+    },
+    {
+      "Time": 3.39058,
+      "Incumbent": 90
+    },
+    {
+      "Time": 3.99685,
+      "Incumbent": 91
+    },
+    {
+      "Time": 4.73611,
+      "Incumbent": 92
+    },
+    {
+      "Time": 5.65873,
+      "Incumbent": 93
+    },
+    {
+      "Time": 9.84541,
+      "Incumbent": 94
+    },
+    {
+      "Time": 17.9369,
+      "Incumbent": 95
+    },
+    {
+      "Time": 121.263,
+      "Incumbent": 96
+    },
+    {
+      "Time": 807.109,
+      "Incumbent": 97
+    },
+    {
+      "Time": 1800.0,
+      "Incumbent": 97
+    }
+  ],
+  [
+    {
+      "Time": 0.0259694,
+      "Incumbent": 71
+    },
+    {
+      "Time": 0.0259956,
+      "Incumbent": 72
+    },
+    {
+      "Time": 0.0260239,
+      "Incumbent": 73
+    },
+    {
+      "Time": 0.0260633,
+      "Incumbent": 74
+    },
+    {
+      "Time": 0.0260726,
+      "Incumbent": 75
+    },
+    {
+      "Time": 0.026094,
+      "Incumbent": 76
+    },
+    {
+      "Time": 0.0261107,
+      "Incumbent": 77
+    },
+    {
+      "Time": 0.0261318,
+      "Incumbent": 78
+    },
+    {
+      "Time": 0.0261893,
+      "Incumbent": 79
+    },
+    {
+      "Time": 0.0262565,
+      "Incumbent": 80
+    },
+    {
+      "Time": 0.0262788,
+      "Incumbent": 81
+    },
+    {
+      "Time": 0.0263793,
+      "Incumbent": 82
+    },
+    {
+      "Time": 0.026425,
+      "Incumbent": 83
+    },
+    {
+      "Time": 0.0264593,
+      "Incumbent": 84
+    },
+    {
+      "Time": 0.0267588,
+      "Incumbent": 85
+    },
+    {
+      "Time": 0.0267882,
+      "Incumbent": 86
+    },
+    {
+      "Time": 0.0268357,
+      "Incumbent": 87
+    },
+    {
+      "Time": 0.0268458,
+      "Incumbent": 88
+    },
+    {
+      "Time": 0.0268725,
+      "Incumbent": 89
+    },
+    {
+      "Time": 3.78524,
+      "Incumbent": 90
+    },
+    {
+      "Time": 4.73056,
+      "Incumbent": 91
+    },
+    {
+      "Time": 4.73061,
+      "Incumbent": 92
+    },
+    {
+      "Time": 8.84595,
+      "Incumbent": 93
+    },
+    {
+      "Time": 8.84786,
+      "Incumbent": 94
+    },
+    {
+      "Time": 34.4599,
+      "Incumbent": 95
+    },
+    {
+      "Time": 101.652,
+      "Incumbent": 96
+    },
+    {
+      "Time": 1800.0,
+      "Incumbent": 96
+    }
+  ],
+  [
+    {
+      "Time": 0.0287967,
+      "Incumbent": 66
+    },
+    {
+      "Time": 0.0288617,
+      "Incumbent": 67
+    },
+    {
+      "Time": 0.0288979,
+      "Incumbent": 68
+    },
+    {
+      "Time": 0.0289406,
+      "Incumbent": 69
+    },
+    {
+      "Time": 0.0289621,
+      "Incumbent": 70
+    },
+    {
+      "Time": 0.0289994,
+      "Incumbent": 71
+    },
+    {
+      "Time": 0.029167,
+      "Incumbent": 72
+    },
+    {
+      "Time": 0.0291873,
+      "Incumbent": 73
+    },
+    {
+      "Time": 0.0292521,
+      "Incumbent": 74
+    },
+    {
+      "Time": 0.0292601,
+      "Incumbent": 75
+    },
+    {
+      "Time": 0.0293255,
+      "Incumbent": 76
+    },
+    {
+      "Time": 0.0293962,
+      "Incumbent": 77
+    },
+    {
+      "Time": 0.0294255,
+      "Incumbent": 78
+    },
+    {
+      "Time": 0.0294627,
+      "Incumbent": 79
+    },
+    {
+      "Time": 0.0299408,
+      "Incumbent": 80
+    },
+    {
+      "Time": 0.0301578,
+      "Incumbent": 81
+    },
+    {
+      "Time": 0.0305463,
+      "Incumbent": 82
+    },
+    {
+      "Time": 0.0306708,
+      "Incumbent": 83
+    },
+    {
+      "Time": 0.0310084,
+      "Incumbent": 84
+    },
+    {
+      "Time": 0.031061,
+      "Incumbent": 85
+    },
+    {
+      "Time": 0.0310727,
+      "Incumbent": 86
+    },
+    {
+      "Time": 0.0314725,
+      "Incumbent": 87
+    },
+    {
+      "Time": 0.0315088,
+      "Incumbent": 88
+    },
+    {
+      "Time": 0.0453807,
+      "Incumbent": 89
+    },
+    {
+      "Time": 2.94017,
+      "Incumbent": 90
+    },
+    {
+      "Time": 2.94075,
+      "Incumbent": 91
+    },
+    {
+      "Time": 4.87309,
+      "Incumbent": 92
+    },
+    {
+      "Time": 4.8732,
+      "Incumbent": 93
+    },
+    {
+      "Time": 8.46473,
+      "Incumbent": 94
+    },
+    {
+      "Time": 51.7182,
+      "Incumbent": 95
+    },
+    {
+      "Time": 121.252,
+      "Incumbent": 96
+    },
+    {
+      "Time": 1800.0,
+      "Incumbent": 96
+    }
+  ],
+  [
+    {
+      "Time": 0.0235282,
+      "Incumbent": 67
+    },
+    {
+      "Time": 0.0235946,
+      "Incumbent": 68
+    },
+    {
+      "Time": 0.0236097,
+      "Incumbent": 69
+    },
+    {
+      "Time": 0.0236298,
+      "Incumbent": 70
+    },
+    {
+      "Time": 0.0236401,
+      "Incumbent": 71
+    },
+    {
+      "Time": 0.0236501,
+      "Incumbent": 72
+    },
+    {
+      "Time": 0.0236706,
+      "Incumbent": 73
+    },
+    {
+      "Time": 0.0236813,
+      "Incumbent": 74
+    },
+    {
+      "Time": 0.0237102,
+      "Incumbent": 75
+    },
+    {
+      "Time": 0.0237338,
+      "Incumbent": 76
+    },
+    {
+      "Time": 0.0237454,
+      "Incumbent": 77
+    },
+    {
+      "Time": 0.023765,
+      "Incumbent": 78
+    },
+    {
+      "Time": 0.0238163,
+      "Incumbent": 79
+    },
+    {
+      "Time": 0.0238849,
+      "Incumbent": 80
+    },
+    {
+      "Time": 0.0239115,
+      "Incumbent": 81
+    },
+    {
+      "Time": 0.0239315,
+      "Incumbent": 82
+    },
+    {
+      "Time": 0.024108,
+      "Incumbent": 83
+    },
+    {
+      "Time": 0.0242883,
+      "Incumbent": 84
+    },
+    {
+      "Time": 0.0243512,
+      "Incumbent": 85
+    },
+    {
+      "Time": 0.0243669,
+      "Incumbent": 86
+    },
+    {
+      "Time": 0.0244499,
+      "Incumbent": 87
+    },
+    {
+      "Time": 0.029818,
+      "Incumbent": 88
+    },
+    {
+      "Time": 0.0548726,
+      "Incumbent": 89
+    },
+    {
+      "Time": 2.78028,
+      "Incumbent": 90
+    },
+    {
+      "Time": 4.13257,
+      "Incumbent": 91
+    },
+    {
+      "Time": 4.13261,
+      "Incumbent": 92
+    },
+    {
+      "Time": 6.85686,
+      "Incumbent": 93
+    },
+    {
+      "Time": 17.684,
+      "Incumbent": 94
+    },
+    {
+      "Time": 32.8332,
+      "Incumbent": 95
+    },
+    {
+      "Time": 70.1951,
+      "Incumbent": 96
+    },
+    {
+      "Time": 236.162,
+      "Incumbent": 97
+    },
+    {
+      "Time": 1800.0,
+      "Incumbent": 97
+    }
+  ]
+]
