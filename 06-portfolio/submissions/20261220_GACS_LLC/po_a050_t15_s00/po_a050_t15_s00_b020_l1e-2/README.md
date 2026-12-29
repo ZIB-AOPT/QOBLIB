@@ -7,10 +7,10 @@ This directory contains the submission for the problem **po_a050_t15_s00_b020_l1
 | Problem | po_a050_t15_s00_b020_l1e-2 |
 | Submitter | Brennan P. Giles |
 | Affiliation | G.A.C.S LLC |
-| Date | 2026-12-20 |
+| Date | 2026-12-29 |
 | ====== |  |
 | Reference | G.A.C.S - proprietary, patent-pending system (closed-source engine, G.A.C.S LLC) |
-| Best Objective Value | -79371 |
+| Best Objective Value | -82092 |
 | Optimality Bound | N/A |
 | ====== |  |
 | Modeling Approach | G.A.C.S - proprietary, patent-pending system |
@@ -32,11 +32,11 @@ This directory contains the submission for the problem **po_a050_t15_s00_b020_l1
 | ====== |  |
 | Hardware Specifications | Intel Core i7-12700KF (12C/20T, 32 GB RAM, Windows 11 x64, Pure CPU; 0 GPU, 0 QPU) |
 | ====== |  |
-| Total Runtime | 22.80 |
-| Time to Solution | 22.80 |
-| CPU Runtime | 22.80 |
+| Total Runtime | 33.00 |
+| Time to Solution | 33.00 |
+| CPU Runtime | 33.00 |
 | GPU Runtime | 0.0 |
 | QPU Runtime | 0.0 |
 | Other HW Runtime | 0.0 |
 | ====== |  |
-| Remarks | Strict improvement over published QOBLIB BKV (-43792 -> -79371); verified EXIT_CODE=0 by check_portfolio; closed-source engine (G.A.C.S LLC). |
+| Remarks | Strict improvement over published QOBLIB BKV (-43792 -> -82092); verified EXIT_CODE=0 by check_portfolio; closed-source engine (G.A.C.S LLC). |

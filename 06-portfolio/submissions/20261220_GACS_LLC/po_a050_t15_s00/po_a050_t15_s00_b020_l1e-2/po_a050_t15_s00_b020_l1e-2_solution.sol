@@ -2,7 +2,7 @@
 instance po_a050_t15_s00
 budget 20
 lambda 0.01
-objective -79371
+objective -82092
 # period symbol long short
 0 GOOG 2 0
 0 GOOGL 0 1
@@ -158,17 +158,34 @@ objective -79371
 9 PEP 1 0
 9 GS 0 1
 9 CAT 0 1
+10 WMT 1 0
+10 V 0 1
+10 XOM 0 1
+10 MA 1 0
+10 UNH 0 1
+10 ORCL 1 0
+10 PG 1 0
+10 JNJ 0 2
+10 ABBV 0 1
+10 CRM 1 0
+10 CVX 1 0
+10 TMUS 1 0
+10 MS 1 0
+10 NOW 0 1
+10 IBM 0 1
+10 PEP 0 1
+10 ABT 1 0
+10 PM 0 1
 11 MSFT 1 0
 11 GOOG 1 0
 11 GOOGL 0 1
 11 TSLA 1 0
+11 WMT 0 1
 11 LLY 0 1
-11 XOM 1 0
 11 UNH 1 0
 11 JNJ 0 2
 11 BAC 0 1
-11 CVX 0 1
-11 KO 1 0
+11 KO 2 0
 11 CSCO 0 2
 11 MS 1 0
 11 LIN 2 0

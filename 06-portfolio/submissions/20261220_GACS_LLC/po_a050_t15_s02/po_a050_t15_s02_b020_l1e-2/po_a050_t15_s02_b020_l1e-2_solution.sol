@@ -2,7 +2,7 @@
 instance po_a050_t15_s02
 budget 20
 lambda 0.01
-objective -67129
+objective -67972
 # period symbol long short
 0 AAPL 0 1
 0 AVGO 1 0
@@ -76,8 +76,8 @@ objective -67129
 6 AAPL 0 1
 6 MSFT 1 0
 6 WMT 1 0
-6 V 1 0
-6 UNH 0 1
+6 JPM 1 0
+6 MA 1 0
 6 ORCL 0 1
 6 HD 0 1
 6 CRM 1 0
@@ -91,7 +91,7 @@ objective -67129
 6 ABT 0 1
 6 GE 1 0
 6 GS 0 1
-6 PM 1 0
+6 CAT 0 1
 7 MSFT 1 0
 7 AMZN 0 1
 7 TSLA 0 1
