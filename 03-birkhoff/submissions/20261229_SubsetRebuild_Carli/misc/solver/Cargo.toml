@@ -1,0 +1,18 @@
+[package]
+name = "subset_rebuild"
+version = "1.0.0"
+edition = "2021"
+
+# No external crates: standard library only.
+[dependencies]
+
+[[bin]]
+name = "subset_rebuild"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+debug = false
