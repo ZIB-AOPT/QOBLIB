@@ -7,10 +7,10 @@ This directory contains the submission for the problem **B64_64_7**.
 | Problem | B64_64_7 |
 | Submitter | Brennan P. Giles |
 | Affiliation | G.A.C.S LLC |
-| Date | 2026-12-18 |
+| Date | 2026-12-29 |
 | ====== |  |
 | Reference | G.A.C.S - proprietary, patent-pending system (closed-source engine, G.A.C.S LLC) |
-| Best Objective Value | 161 |
+| Best Objective Value | 64 |
 | Optimality Bound | N/A |
 | ====== |  |
 | Modeling Approach | G.A.C.S - proprietary, patent-pending system |
@@ -39,4 +39,4 @@ This directory contains the submission for the problem **B64_64_7**.
 | QPU Runtime | 0.0 |
 | Other HW Runtime | 0.0 |
 | ====== |  |
-| Remarks | Strict improvement over prior QOBLIB BKV (163 -> 161 permutations); verified EXIT_CODE=0 by check_birkhoff; closed-source engine (G.A.C.S LLC). |
+| Remarks | Strict improvement over prior QOBLIB BKV (163 -> 64 permutations); verified EXIT_CODE=0 by check_birkhoff; closed-source engine (G.A.C.S LLC). |

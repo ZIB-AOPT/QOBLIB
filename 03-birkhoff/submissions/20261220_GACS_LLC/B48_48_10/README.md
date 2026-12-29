@@ -7,10 +7,10 @@ This directory contains the submission for the problem **B48_48_10**.
 | Problem | B48_48_10 |
 | Submitter | Brennan P. Giles |
 | Affiliation | G.A.C.S LLC |
-| Date | 2026-12-18 |
+| Date | 2026-12-29 |
 | ====== |  |
 | Reference | G.A.C.S - proprietary, patent-pending system (closed-source engine, G.A.C.S LLC) |
-| Best Objective Value | 122 |
+| Best Objective Value | 48 |
 | Optimality Bound | N/A |
 | ====== |  |
 | Modeling Approach | G.A.C.S - proprietary, patent-pending system |
@@ -32,11 +32,11 @@ This directory contains the submission for the problem **B48_48_10**.
 | ====== |  |
 | Hardware Specifications | Intel Core i7-12700KF (12C/20T, 32 GB RAM, Windows 11 x64, Pure CPU; 0 GPU, 0 QPU) |
 | ====== |  |
-| Total Runtime | 2.40 |
-| Time to Solution | 2.40 |
-| CPU Runtime | 2.40 |
+| Total Runtime | 1.80 |
+| Time to Solution | 1.80 |
+| CPU Runtime | 1.80 |
 | GPU Runtime | 0.0 |
 | QPU Runtime | 0.0 |
 | Other HW Runtime | 0.0 |
 | ====== |  |
-| Remarks | Strict improvement over prior QOBLIB BKV (141 -> 122 permutations); verified EXIT_CODE=0 by check_birkhoff; closed-source engine (G.A.C.S LLC). |
+| Remarks | Strict improvement over prior QOBLIB BKV (141 -> 48 permutations); verified EXIT_CODE=0 by check_birkhoff; closed-source engine (G.A.C.S LLC). |
