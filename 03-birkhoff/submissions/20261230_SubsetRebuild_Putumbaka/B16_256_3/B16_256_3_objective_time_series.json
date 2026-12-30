@@ -1,0 +1,34 @@
+[
+ [
+  {
+   "Time": 0.000459083,
+   "Incumbent": 77,
+   "Error": 0.0
+  },
+  {
+   "Time": 0.000895083,
+   "Incumbent": 76,
+   "Error": 0.0
+  },
+  {
+   "Time": 0.0330335,
+   "Incumbent": 75,
+   "Error": 0.0
+  },
+  {
+   "Time": 0.126806,
+   "Incumbent": 74,
+   "Error": 0.0
+  },
+  {
+   "Time": 0.15597,
+   "Incumbent": 73,
+   "Error": 0.0
+  },
+  {
+   "Time": 1.432710583,
+   "Incumbent": 72,
+   "Error": 0.0
+  }
+ ]
+]
