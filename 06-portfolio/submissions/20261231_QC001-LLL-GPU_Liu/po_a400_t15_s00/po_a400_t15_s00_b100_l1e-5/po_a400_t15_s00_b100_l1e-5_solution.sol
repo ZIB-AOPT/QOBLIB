@@ -1,8 +1,8 @@
-# QC001-SubspaceLLL-GPU first-ever solution (po_a400_t15_s00_b100_l1e-5, Subspace-LLL CVP + Multi-GPU PT + Viterbi LNS)
+# QC001-ApexGPU solution (po_a400_t15_s00_b100_l1e-5, Rank-29 Spectral-Factor QP Seeding + 64-Thread GPU PT + Warp-LNS + GPU 4-Opt + Multi-Day Polish)
 instance po_a400_t15_s00
 budget 100
 lambda 1e-05
-objective -4227612
+objective -4227692
 # period symbol long short
 0 NVDA 3 0
 0 NFLX 3 0
@@ -42,7 +42,7 @@ objective -4227612
 1 MA 0 3
 1 GE 3 0
 1 ADBE 0 3
-1 PLTR 0 2
+1 PLTR 0 1
 1 TJX 0 3
 1 PANW 0 3
 1 MU 3 0
@@ -53,6 +53,7 @@ objective -4227612
 1 ORLY 0 3
 1 FDX 0 3
 1 WDAY 0 3
+1 CPRT 0 1
 1 AZO 0 3
 1 PSA 3 0
 1 NEM 3 0
@@ -65,7 +66,6 @@ objective -4227612
 1 MCHP 3 0
 1 WST 0 3
 1 NTAP 3 0
-1 ON 1 0
 1 IFF 3 0
 1 CFG 3 0
 1 FSLR 3 0
@@ -73,6 +73,7 @@ objective -4227612
 1 ULTA 0 3
 1 PODD 3 0
 1 JBHT 0 3
+1 COO 1 0
 1 JBL 0 3
 2 GOOG 3 0
 2 GOOGL 3 0
@@ -146,7 +147,7 @@ objective -4227612
 3 SMCI 0 3
 3 JBL 0 3
 4 UNH 3 0
-4 NOW 2 0
+4 NOW 1 0
 4 GE 3 0
 4 AMD 0 3
 4 ADBE 3 0
@@ -164,13 +165,14 @@ objective -4227612
 4 VST 0 1
 4 AFL 0 3
 4 PWR 3 0
-4 PSX 0 2
+4 PSX 0 3
 4 AXON 0 3
 4 F 0 3
 4 RMD 3 0
 4 HUM 3 0
 4 EQT 0 3
-4 HPE 0 2
+4 TPL 1 0
+4 HPE 0 1
 4 TYL 3 0
 4 NTAP 0 3
 4 WBD 0 3
@@ -186,6 +188,7 @@ objective -4227612
 5 QCOM 0 3
 5 BKNG 3 0
 5 ANET 3 0
+5 ETN 1 0
 5 PANW 3 0
 5 CEG 3 0
 5 PYPL 1 0
@@ -196,14 +199,13 @@ objective -4227612
 5 FDX 3 0
 5 VST 0 3
 5 GM 3 0
-5 AZO 1 0
-5 URI 1 0
 5 PWR 3 0
 5 LULU 0 3
 5 AXON 3 0
 5 F 3 0
 5 EXR 0 3
 5 DXCM 0 3
+5 TPL 1 0
 5 EBAY 3 0
 5 MCHP 0 3
 5 MPWR 0 3
@@ -333,7 +335,7 @@ objective -4227612
 8 JBL 0 3
 9 ORCL 3 0
 9 GE 0 3
-9 ADBE 2 0
+9 ADBE 3 0
 9 COP 3 0
 9 MU 3 0
 9 PYPL 3 0
@@ -346,19 +348,18 @@ objective -4227612
 9 FCX 3 0
 9 FICO 0 3
 9 NDAQ 0 3
-9 LEN 0 1
 9 TTWO 0 3
 9 TPL 3 0
 9 CNC 0 2
 9 DECK 3 0
 9 HSY 0 3
 9 CAH 0 3
-9 CSGP 3 0
+9 CSGP 2 0
 9 PPG 0 3
 9 WST 3 0
 9 ADM 3 0
 9 WAT 0 3
-9 ON 0 1
+9 ON 0 2
 9 NRG 3 0
 9 FSLR 3 0
 9 STX 0 3
@@ -388,12 +389,12 @@ objective -4227612
 10 FAST 3 0
 10 LEN 0 3
 10 HUM 3 0
-10 EFX 0 3
+10 EFX 0 2
 10 HPE 3 0
 10 MPWR 0 3
 10 FITB 0 3
 10 WBD 0 2
-10 ON 0 1
+10 ON 0 2
 10 TER 0 3
 10 CTRA 3 0
 10 NRG 3 0

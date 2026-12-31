@@ -1,8 +1,8 @@
-# QC001-SubspaceLLL-GPU first-ever solution (po_a400_t15_s00_b100_l1e-6, Subspace-LLL CVP + Multi-GPU PT + Viterbi LNS)
+# QC001-ApexGPU solution (po_a400_t15_s00_b100_l1e-6, Rank-29 Spectral-Factor QP Seeding + 64-Thread GPU PT + Warp-LNS + GPU 4-Opt + Multi-Day Polish)
 instance po_a400_t15_s00
 budget 100
 lambda 1e-06
-objective -4699586
+objective -4699622
 # period symbol long short
 0 NVDA 3 0
 0 MS 0 3
@@ -415,8 +415,8 @@ objective -4699586
 11 ULTA 0 3
 11 SMCI 0 3
 11 JBL 2 0
-12 NVDA 0 1
-12 AVGO 0 3
+12 NVDA 0 2
+12 AVGO 0 2
 12 UNH 3 0
 12 MS 3 0
 12 PLTR 3 0
@@ -449,7 +449,7 @@ objective -4699586
 12 ULTA 0 3
 12 JBHT 0 3
 12 SMCI 0 3
-13 NVDA 0 1
+13 NVDA 0 2
 13 META 1 0
 13 TSLA 0 3
 13 XOM 3 0
@@ -469,7 +469,7 @@ objective -4699586
 13 VLO 3 0
 13 KR 3 0
 13 XEL 2 0
-13 LEN 0 3
+13 LEN 0 2
 13 CCL 0 3
 13 EFX 0 3
 13 TPL 3 0

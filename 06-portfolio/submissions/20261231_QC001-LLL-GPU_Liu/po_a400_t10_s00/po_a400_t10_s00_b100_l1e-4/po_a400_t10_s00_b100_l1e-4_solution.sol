@@ -1,8 +1,8 @@
-# QC001-SubspaceLLL-GPU first-ever solution (po_a400_t10_s00_b100_l1e-4, Subspace-LLL CVP + Multi-GPU PT + Viterbi LNS)
+# QC001-ApexGPU solution (po_a400_t10_s00_b100_l1e-4, Rank-29 Spectral-Factor QP Seeding + 64-Thread GPU PT + Warp-LNS + GPU 4-Opt + Multi-Day Polish)
 instance po_a400_t10_s00
 budget 100
 lambda 0.0001
-objective -2381658
+objective -2381689
 # period symbol long short
 0 NVDA 1 0
 0 NFLX 2 0
@@ -82,11 +82,11 @@ objective -2381658
 1 JBL 0 2
 1 BBY 0 2
 1 FDS 0 3
-2 GOOG 3 0
+2 GOOG 2 0
 2 GOOGL 3 0
 2 META 2 0
 2 TSLA 2 0
-2 ACN 0 1
+2 ACN 0 3
 2 GE 3 0
 2 INTU 0 3
 2 PLTR 1 0
@@ -94,29 +94,28 @@ objective -2381658
 2 MU 3 0
 2 UPS 0 2
 2 EQIX 0 3
-2 INTC 0 2
+2 INTC 0 1
 2 AON 0 3
 2 MMM 3 0
-2 FTNT 0 3
+2 FTNT 0 2
 2 WDAY 3 0
 2 SPG 0 3
 2 TGT 3 0
-2 TFC 0 1
 2 MPC 3 0
 2 DFS 0 2
-2 HES 1 0
+2 HES 3 0
 2 VLO 3 0
-2 XEL 0 3
+2 XEL 0 2
 2 RMD 0 3
+2 EXR 0 2
 2 IRM 3 0
 2 LVS 3 0
 2 ROK 0 3
 2 GDDY 3 0
 2 SYF 0 3
-2 VTR 0 1
 2 WST 1 0
 2 NTAP 0 2
-2 IFF 1 0
+2 ES 0 1
 2 MKC 1 0
 2 ULTA 0 3
 2 PODD 0 3
@@ -289,12 +288,12 @@ objective -2381658
 6 MKC 3 0
 6 IP 0 3
 6 SMCI 0 3
+7 NVDA 1 0
 7 AMZN 3 0
 7 AVGO 1 0
-7 WMT 0 1
-7 NOW 2 0
+7 NOW 1 0
 7 PEP 0 3
-7 AMD 0 2
+7 AMD 0 3
 7 ADBE 3 0
 7 PLTR 0 3
 7 PFE 0 3
@@ -304,32 +303,31 @@ objective -2381658
 7 MU 3 0
 7 UPS 3 0
 7 CRWD 0 3
-7 ABNB 0 2
+7 ABNB 0 1
 7 VST 3 0
 7 FCX 3 0
 7 CMI 0 3
 7 MPC 3 0
 7 HES 0 3
-7 LULU 0 2
-7 AXON 0 1
-7 VLO 2 0
+7 LULU 0 1
+7 AXON 0 2
+7 VLO 1 0
 7 F 3 0
 7 XEL 1 0
 7 DXCM 0 2
-7 CCL 0 1
-7 EQT 1 0
+7 EQT 2 0
 7 TPL 3 0
-7 CSGP 0 2
+7 HPE 0 1
+7 CSGP 0 3
 7 DOW 0 3
 7 GDDY 0 3
-7 HAL 2 0
+7 HAL 3 0
 7 WST 3 0
 7 ADM 1 0
-7 EXPE 3 0
+7 EXPE 2 0
 7 ES 0 3
 7 NTRS 1 0
-7 ZBRA 1 0
-7 FSLR 1 0
+7 FSLR 2 0
 7 MKC 0 3
 7 IP 3 0
 8 AVGO 0 3

@@ -1,4 +1,4 @@
-# QC001-SubspaceLLL-GPU first-ever solution (po_a400_t15_s00_b100_l0, Subspace-LLL CVP + Multi-GPU PT + Viterbi LNS)
+# QC001-SubspaceLLL-GPU solution (po_a400_t15_s00_b100_l0, Subspace-LLL CVP + Multi-GPU PT + Viterbi LNS)
 instance po_a400_t15_s00
 budget 100
 lambda 0.0

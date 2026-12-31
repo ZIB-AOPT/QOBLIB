@@ -2,23 +2,25 @@
 instance po_a050_t10_s02
 budget 20
 lambda 0.01
-objective -69656
+objective -70439
 # period  symbol  long  short
-0 AAPL 0 1
+0 MSFT 1 0
 0 AVGO 1 0
-0 WMT 0 1
-0 JPM 1 0
-0 V 0 1
+0 WMT 0 2
 0 XOM 0 1
-0 ORCL 1 0
-0 HD 2 0
-0 PG 3 0
+0 MA 0 1
+0 COST 0 1
+0 PG 1 0
 0 BAC 1 0
-0 AXP 0 1
-0 ACN 0 3
-0 LIN 0 1
+0 ABBV 1 0
+0 KO 2 0
+0 TMUS 1 0
+0 ACN 0 2
 0 PEP 0 1
 0 GS 0 1
+0 PM 0 1
+0 ADBE 0 1
+0 CAT 1 0
 1 AAPL 1 0
 1 NVDA 1 0
 1 MSFT 0 1
@@ -128,25 +130,22 @@ objective -69656
 6 GE 1 0
 6 AMD 0 1
 6 PM 1 0
-7 MSFT 1 0
-7 AMZN 0 1
 7 TSLA 0 1
-7 WMT 1 0
-7 JPM 1 0
-7 V 0 1
-7 MA 2 0
-7 HD 0 1
-7 BAC 1 0
-7 ABBV 0 1
+7 JPM 3 0
+7 UNH 1 0
+7 HD 0 2
+7 PG 0 1
 7 CRM 1 0
 7 KO 0 1
+7 MRK 1 0
 7 TMUS 1 0
 7 WFC 0 1
-7 CSCO 0 1
+7 AXP 0 1
 7 BX 1 0
-7 LIN 1 0
+7 LIN 2 0
 7 GE 1 0
 7 GS 0 1
+7 PM 0 1
 8 GOOG 1 0
 8 WMT 3 0
 8 JPM 0 1
