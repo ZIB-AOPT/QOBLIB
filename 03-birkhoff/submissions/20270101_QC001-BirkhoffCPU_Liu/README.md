@@ -1,9 +1,9 @@
 # QC001-BirkhoffCPU: Exact-Integer Spectrum Unpeeling & Subset-LNS for `03-birkhoff`
 
-This submission provides **181 strictly improved** (`NEW_BKV`) exact integer
+This submission provides **182 strictly improved** (`NEW_BKV`) exact integer
 Minimum Birkhoff Decomposition solutions over `main` (`5538450`), reducing the total
-permutation count by **5,306** matrices (**75** sparse improvements,
-sum drop **-5,095**; **106** dense improvements, sum drop **-211**).
+permutation count by **5,307** matrices (**75** sparse improvements,
+sum drop **-5,095**; **107** dense improvements, sum drop **-212**).
 
 Every solution is an exact integer convex combination (`sum(weights) == scale`, all `weights > 0`,
 `tolerance = 0.0`) verified by the official `03-birkhoff/check` Rust checker and
@@ -52,7 +52,7 @@ Every solution is an exact integer convex combination (`sum(weights) == scale`, 
 | 10 | sparse | 2 | -15 |
 | 11 | dense | 5 | -6 |
 | 11 | sparse | 3 | -40 |
-| 12 | dense | 5 | -6 |
+| 12 | dense | 6 | -7 |
 | 12 | sparse | 2 | -54 |
 | 13 | dense | 6 | -9 |
 | 13 | sparse | 3 | -74 |
@@ -73,7 +73,7 @@ Every solution is an exact integer convex combination (`sum(weights) == scale`, 
 | 100 | dense | 3 | -6 |
 | 100 | sparse | 10 | -1799 |
 
-## All 181 Strictly Improved Instances
+## All 182 Strictly Improved Instances
 
 | Instance | Kind | `n` | `main` BKV | Ours | Diff | Winning Src |
 |---|---|---:|---:|---:|---:|---|
@@ -140,6 +140,7 @@ Every solution is an exact integer convex combination (`sum(weights) == scale`, 
 | B11_11_8 | sparse | 11 | 26 | **11** | -15 | planted_0 |
 | B11_11_9 | sparse | 11 | 17 | **11** | -6 | spectrum_0 |
 | B12_144_2 | dense | 12 | 62 | **61** | -1 | w2_lns_406240 |
+| B12_144_3 | dense | 12 | 62 | **61** | -1 | w4_ilns |
 | B12_144_6 | dense | 12 | 62 | **61** | -1 | maxmin_3 |
 | B12_144_7 | dense | 12 | 62 | **61** | -1 | w2_lns_21664 |
 | B12_144_8 | dense | 12 | 61 | **60** | -1 | w2_lns_890816 |
