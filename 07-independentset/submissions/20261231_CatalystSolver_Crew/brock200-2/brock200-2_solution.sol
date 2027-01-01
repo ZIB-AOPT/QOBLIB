@@ -1,0 +1,14 @@
+# Catalyst Solver sg_oksw_v8 | brock200-2
+# Objective value = 12
+27
+48
+55
+70
+105
+120
+121
+135
+145
+149
+158
+183
