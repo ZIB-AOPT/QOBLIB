@@ -1,9 +1,9 @@
 # QC001-BirkhoffCPU: Exact-Integer Spectrum Unpeeling & Subset-LNS for `03-birkhoff`
 
-This submission provides **176 strictly improved** (`NEW_BKV`) exact integer
+This submission provides **181 strictly improved** (`NEW_BKV`) exact integer
 Minimum Birkhoff Decomposition solutions over `main` (`5538450`), reducing the total
-permutation count by **5,301** matrices (**75** sparse improvements,
-sum drop **-5,095**; **101** dense improvements, sum drop **-206**).
+permutation count by **5,306** matrices (**75** sparse improvements,
+sum drop **-5,095**; **106** dense improvements, sum drop **-211**).
 
 Every solution is an exact integer convex combination (`sum(weights) == scale`, all `weights > 0`,
 `tolerance = 0.0`) verified by the official `03-birkhoff/check` Rust checker and
@@ -42,11 +42,11 @@ Every solution is an exact integer convex combination (`sum(weights) == scale`, 
 
 | `n` | Kind | `NEW_BKV` | Sum Drop |
 |---:|---|---:|---:|
-| 6 | dense | 9 | -17 |
+| 6 | dense | 10 | -18 |
 | 7 | dense | 10 | -34 |
 | 7 | sparse | 3 | -3 |
 | 8 | dense | 10 | -30 |
-| 9 | dense | 8 | -13 |
+| 9 | dense | 9 | -14 |
 | 9 | sparse | 2 | -17 |
 | 10 | dense | 8 | -12 |
 | 10 | sparse | 2 | -15 |
@@ -62,22 +62,23 @@ Every solution is an exact integer convex combination (`sum(weights) == scale`, 
 | 15 | sparse | 3 | -82 |
 | 16 | dense | 6 | -14 |
 | 16 | sparse | 5 | -132 |
-| 24 | dense | 6 | -12 |
+| 24 | dense | 7 | -13 |
 | 24 | sparse | 8 | -319 |
 | 32 | dense | 7 | -11 |
 | 32 | sparse | 10 | -601 |
 | 48 | dense | 6 | -13 |
 | 48 | sparse | 10 | -858 |
-| 64 | dense | 3 | -7 |
+| 64 | dense | 4 | -8 |
 | 64 | sparse | 10 | -1042 |
-| 100 | dense | 2 | -5 |
+| 100 | dense | 3 | -6 |
 | 100 | sparse | 10 | -1799 |
 
-## All 176 Strictly Improved Instances
+## All 181 Strictly Improved Instances
 
 | Instance | Kind | `n` | `main` BKV | Ours | Diff | Winning Src |
 |---|---|---:|---:|---:|---:|---|
 | B6_36_1 | dense | 6 | 22 | **21** | -1 | lns_8768 |
+| B6_36_10 | dense | 6 | 20 | **19** | -1 | w3_ilns |
 | B6_36_2 | dense | 6 | 22 | **19** | -3 | lns_3552 |
 | B6_36_3 | dense | 6 | 21 | **20** | -1 | lns_58816 |
 | B6_36_4 | dense | 6 | 22 | **20** | -2 | lns_4192 |
@@ -111,6 +112,7 @@ Every solution is an exact integer convex combination (`sum(weights) == scale`, 
 | B8_64_9 | dense | 8 | 35 | **32** | -3 | lns_864 |
 | B9_81_1 | dense | 9 | 39 | **38** | -1 | w2_lns_151328 |
 | B9_81_10 | dense | 9 | 41 | **39** | -2 | lns_2880 |
+| B9_81_3 | dense | 9 | 39 | **38** | -1 | w3_ilns |
 | B9_81_4 | dense | 9 | 39 | **38** | -1 | w2_lns_72096 |
 | B9_81_5 | dense | 9 | 39 | **38** | -1 | lns_37312 |
 | B9_81_6 | dense | 9 | 40 | **37** | -3 | maxmin_3 |
@@ -185,6 +187,7 @@ Every solution is an exact integer convex combination (`sum(weights) == scale`, 
 | B24_576_3 | dense | 24 | 106 | **104** | -2 | lns_1120 |
 | B24_576_4 | dense | 24 | 106 | **105** | -1 | lns_13536 |
 | B24_576_5 | dense | 24 | 106 | **104** | -2 | lns_128 |
+| B24_576_7 | dense | 24 | 104 | **103** | -1 | w3_ilns |
 | B24_576_8 | dense | 24 | 106 | **103** | -3 | maxmin_3 |
 | B24_576_9 | dense | 24 | 105 | **104** | -1 | maxmin_3 |
 | B24_24_1 | sparse | 24 | 69 | **24** | -45 | spectrum_0 |
@@ -228,6 +231,7 @@ Every solution is an exact integer convex combination (`sum(weights) == scale`, 
 | B48_48_7 | sparse | 48 | 138 | **48** | -90 | spectrum_0 |
 | B48_48_8 | sparse | 48 | 128 | **48** | -80 | spectrum_0 |
 | B48_48_9 | sparse | 48 | 133 | **48** | -85 | spectrum_0 |
+| B64_4096_3 | dense | 64 | 252 | **251** | -1 | w3_ilns |
 | B64_4096_5 | dense | 64 | 260 | **257** | -3 | maxmin_3 |
 | B64_4096_7 | dense | 64 | 257 | **255** | -2 | maxmin_3 |
 | B64_4096_8 | dense | 64 | 258 | **256** | -2 | lns_154624 |
@@ -243,6 +247,7 @@ Every solution is an exact integer convex combination (`sum(weights) == scale`, 
 | B64_64_9 | sparse | 64 | 166 | **64** | -102 | spectrum_0 |
 | B100_10000_3 | dense | 100 | 425 | **423** | -2 | maxmin_3 |
 | B100_10000_4 | dense | 100 | 424 | **421** | -3 | maxmin_3 |
+| B100_10000_5 | dense | 100 | 423 | **422** | -1 | w3_ilns |
 | B100_100_1 | sparse | 100 | 283 | **100** | -183 | spectrum_0 |
 | B100_100_10 | sparse | 100 | 276 | **100** | -176 | spectrum_0 |
 | B100_100_2 | sparse | 100 | 279 | **100** | -179 | spectrum_0 |
