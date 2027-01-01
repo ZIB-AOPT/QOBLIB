@@ -1,0 +1,100 @@
+n,energy,status
+2,1,optimal
+3,1,optimal
+4,2,optimal
+5,2,optimal
+6,7,optimal
+7,3,optimal
+8,8,optimal
+9,12,optimal
+10,13,optimal
+11,5,optimal
+12,10,optimal
+13,6,optimal
+14,19,optimal
+15,15,optimal
+16,24,optimal
+17,32,optimal
+18,25,optimal
+19,29,optimal
+20,26,optimal
+21,26,optimal
+22,39,optimal
+23,47,optimal
+24,36,optimal
+25,36,optimal
+26,45,optimal
+27,37,optimal
+28,50,optimal
+29,62,optimal
+30,59,optimal
+31,67,optimal
+32,64,optimal
+33,64,optimal
+34,65,optimal
+35,73,optimal
+36,82,optimal
+37,86,optimal
+38,87,optimal
+39,99,optimal
+40,108,optimal
+41,108,optimal
+42,101,optimal
+43,109,optimal
+44,122,optimal
+45,118,optimal
+46,131,optimal
+47,135,optimal
+48,140,optimal
+49,136,optimal
+50,153,optimal
+51,153,optimal
+52,166,optimal
+53,170,optimal
+54,175,optimal
+55,171,optimal
+56,192,optimal
+57,188,optimal
+58,197,optimal
+59,205,optimal
+60,218,optimal
+61,226,optimal
+62,235,optimal
+63,207,optimal
+64,208,optimal
+65,240,optimal
+66,257,optimal
+67,241,best known
+68,250,best known
+69,274,best known
+70,295,best known
+71,275,best known
+72,300,best known
+73,308,best known
+74,341,best known
+75,329,best known
+76,334,best known
+77,358,best known
+78,347,best known
+79,339,best known
+80,352,best known
+81,372,best known
+82,377,best known
+83,377,best known
+84,430,best known
+85,414,best known
+86,439,best known
+87,431,best known
+88,448,best known
+89,432,best known
+90,453,best known
+91,477,best known
+92,498,best known
+93,486,best known
+94,499,best known
+95,479,best known
+96,520,best known
+97,536,best known
+98,545,best known
+99,577,best known
+100,578,best known

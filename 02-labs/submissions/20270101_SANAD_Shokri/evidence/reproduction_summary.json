@@ -1,0 +1,14 @@
+{
+  "runs": 400,
+  "exact_match_fields": [
+    "energy",
+    "bits",
+    "phase_queries",
+    "shots",
+    "max_free_qubits"
+  ],
+  "exact_matches": 400,
+  "mismatches": [],
+  "invalid_requests_rejected": 4,
+  "elapsed_seconds": 52.92406166600006
+}
